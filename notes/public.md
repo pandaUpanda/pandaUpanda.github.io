@@ -51,6 +51,28 @@
 **ISBN**: 978-601-12-4679-8	
 
 
+### Vibe Coding: программирование с помощью искусственного интеллекта
 
+![](https://content.img-gorod.ru/pim/products/images/d2/17/019fe04f-ec8f-7649-b725-b3201109d217.jpg/?width=300&height=400)
+
+**Оригинал**: Beyond Vibe Coding (by Addy Osmani)
+
+**Книга**: Османи Э., Vibe Coding: программирование с помощью искусственного интеллекта
+
+**Роль**: Научная редактура
+
+**ISBN**: 978-601-12-9040-1	
+
+### Апгрейд машинного обучения. Руководство по MLOps, LLMs и инфраструктуре ML для дата-сайентистов
+
+![](https://content.img-gorod.ru/pim/products/images/31/9c/01a08af2-0b55-7f87-898e-7a1a0d8c319c.jpg?width=300&height=400)
+
+**Оригинал**: Machine Learning Upgrade: A Data Scientist's Guide to MLOps, LLMs, and ML Infrastructure (by Kristen Kehrer, Caleb Kaiser)
+
+**Книга**: Кристен Керер,vКалеб Кайзер, Апгрейд машинного обучения. Руководство по MLOps, LLMs и инфраструктуре ML для дата-сайентистов
+
+**Роль**: Научная редактура
+
+**ISBN**: 978-5-04-201416-1
 
 
